@@ -88,6 +88,7 @@ h3 { font-size: 1.2rem; margin: 1.8rem 0 .6rem; }
 .bio > p:first-child { font: 400 1.32rem/1.5 var(--serif); color: var(--ink); margin-bottom: 1.2em; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .bio strong { font-weight: 600; }
+.bio p > strong:first-child { font-family: var(--serif); font-size: 1.08em; color: var(--accent-ink); }
 
 .block { margin-top: 3rem; }
 .block > h2, .block-head h2 { margin: 0 0 1.1rem; padding-bottom: .5rem; border-bottom: 1px solid var(--rule); }

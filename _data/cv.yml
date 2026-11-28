@@ -35,3 +35,13 @@
     text: "Master's degree, Paris School of Economics."
   - years: 2008–2011
     text: École normale supérieure of Cachan.
+- section: Awards
+  items:
+  - years: "2017"
+    text: "Jean-Claude Eicher prize (AJCEDU), for the PhD thesis."
+  - years: "2016"
+    text: "Edgard Milhaud prize (CIRIEC), for the PhD thesis."
+  - years: "2015"
+    text: "Jacques Tymen prize (AES), for the PhD thesis."
+  - years: ""
+    text: "Thesis prize of the OVE (Observatoire national de la vie étudiante)."
