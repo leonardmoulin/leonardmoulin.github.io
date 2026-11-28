@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1 class="visually-hidden">{{ site.author.name }}</h1>
+  <div class="bio">
+    {{ content }}
+  </div>
+</section>
+
+{% if site.interests %}
+<section class="block">
+  <h2>Research interests</h2>
+  <ul class="tags">
+    {% for t in site.interests %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="block">
+  <div class="block-head">
+    <h2>Recent publications</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
+  </div>
+  <ol class="entries">
+    {% assign recent = site.data.publications[0].items | slice: 0, 4 %}
+    {% for p in recent %}{% include pub.html p=p %}{% endfor %}
+  </ol>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Work in progress</h2>
+    <a class="more" href="{{ '/work/' | relative_url }}">All projects {% include icon.html name="arrow" %}</a>
+  </div>
+  <ol class="entries compact">
+    {% assign wip = site.data.work | slice: 0, 3 %}
+    {% for p in wip %}{% include pub.html p=p %}{% endfor %}
+  </ol>
+</section>

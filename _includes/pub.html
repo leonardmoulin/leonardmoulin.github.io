@@ -1,0 +1,9 @@
+{% assign p = include.p %}<li class="entry">
+  <span class="entry-year">{{ p.year }}</span>
+  <div class="entry-body">
+    <p class="entry-title">{% if p.url %}<a href="{% if p.url contains '://' %}{{ p.url }}{% else %}{{ p.url | relative_url }}{% endif %}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+    {% if p.coauthors %}<p class="entry-authors">with {{ p.coauthors }}</p>{% endif %}
+    {% if p.details %}<p class="entry-venue">{{ p.details | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+    {% if p.status %}<p class="entry-venue">{{ p.status | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+  </div>
+</li>

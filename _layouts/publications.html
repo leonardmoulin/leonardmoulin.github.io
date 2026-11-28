@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{{ content }}
+
+<nav class="toc" aria-label="Sections">
+  {% for s in site.data.publications %}
+  <a href="#{{ s.section | slugify }}">{{ s.section }} <span class="count">{{ s.items | size }}</span></a>
+  {% endfor %}
+</nav>
+
+{% for s in site.data.publications %}
+<section class="block" id="{{ s.section | slugify }}">
+  <h2>{{ s.section }}</h2>
+  <ol class="entries">
+    {% for p in s.items %}{% include pub.html p=p %}{% endfor %}
+  </ol>
+</section>
+{% endfor %}

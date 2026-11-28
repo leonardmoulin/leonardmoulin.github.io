@@ -1,0 +1,22 @@
+# Travaux en cours affichés sur la page « Work in progress ».
+#   title     : titre ; url : lien (facultatif) ; coauthors : co-auteurs (facultatif)
+#   status    : état d'avancement (ex. « Revise and resubmit at *Journal* ») ; facultatif
+
+- title: "Grade Retention and Long-Term Outcomes: Evidence from French Data"
+  coauthors: Florent Sari
+  status: "Revise and resubmit at *Empirical Economics*"
+- title: "Comparative Review of Educational Inequalities: Longitudinal Perspectives from France and Italy"
+  coauthors: "Ilaria Lievore, Veronica Mobilio and Mattéo Lanoë"
+  status: "Revise and resubmit at *Comparative Education Review*"
+- title: "The impact of congestion pricing policies on primary school students' performance: individual-level evidence from Milan's Area C"
+  url: "https://doi.org/10.48756/ined-dt-308.0526"
+  coauthors: Valeria Maria Urbano and Lorenzo Maraviglia
+  status: "*Documents de travail de l'Ined*, n°308"
+- title: "From School to the Labor Market: How Illness Shapes Pathways"
+  coauthors: Mara Soncin and Giulia Vaiani
+- title: Private Gains? Public Debate. Evaluating the Effects of Private Primary Schooling in France
+  coauthors: Priya Maurya
+- title: "Educational Inequality in Europe: A Longitudinal and Comparative Perspective"
+  status: "Edited volume, V. Mobilio, E. Pavolini, G. Argentin and L. Moulin (eds.), Edward Elgar"
+- title: The trajectories of job seekers with activity
+  coauthors: Sabina Issehnane

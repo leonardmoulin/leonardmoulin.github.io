@@ -1,25 +1,67 @@
+# ------------------------------------------------------------------
+#  Réglages du site — modifiables directement sur GitHub
+# ------------------------------------------------------------------
+
 title: Léonard Moulin
-description: Researcher at Ined (Institut national d'études démographiques)
-email: leonard.moulin@ined.fr
-author: Léonard Moulin
+description: "Economist, tenured researcher at Ined (French Institute for Demographic Studies). Economics of education, inequalities, life-course trajectories and urban mobility."
+url: "https://leonardmoulin.github.io"
 lang: en
 
-# Thème pris en charge nativement par GitHub Pages (aucune installation nécessaire)
-theme: minima
+author:
+  name: Léonard Moulin
+  position: Tenured Researcher in Economics
+  affiliations:
+    - name: "Ined — Economic Demography (UR9)"
+      url: "https://www.ined.fr/en/research/research-teams/UR09"
+    - name: "Érudite, Université Paris-Est Créteil (associate)"
+      url: "https://erudite.univ-paris-est.fr/"
+  location: "Campus Condorcet, Aubervilliers"
+  email: leonard.moulin@ined.fr
+  # Photo : déposer le fichier dans assets/img/ puis indiquer son nom ici,
+  # par exemple  photo: assets/img/photo.jpg   (sinon les initiales s'affichent)
+  photo:
+  # CV en PDF : déposer le fichier dans files/ puis indiquer son nom ici,
+  # par exemple  cv_pdf: files/CV_Moulin.pdf   (sinon le bouton n'apparaît pas)
+  cv_pdf:
 
-# Pages affichées dans le menu, dans cet ordre
-header_pages:
-  - publications.md
-  - work.md
-  - cv.md
-  - dissemination.md
+# Liens affichés sous la présentation (supprimer le « # » pour activer une ligne)
+# icônes disponibles : scholar, orcid, repec, linkedin, bluesky, github, link
+links:
+  - { label: "IDEAS / RePEc", url: "https://ideas.repec.org/f/pmo756.html", icon: repec }
+  # - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=XXXX", icon: scholar }
+  # - { label: "ORCID", url: "https://orcid.org/0000-0000-0000-0000", icon: orcid }
+  # - { label: "LinkedIn", url: "https://www.linkedin.com/in/XXXX", icon: linkedin }
+  # - { label: "Bluesky", url: "https://bsky.app/profile/XXXX", icon: bluesky }
+  - { label: "GitHub", url: "https://github.com/leonardmoulin", icon: github }
 
-# Liens sociaux affichés en bas de page (décommenter et compléter si besoin)
-# minima:
-#   social_links:
-#     linkedin: votre-identifiant
-#     github: votre-identifiant
+# Menu du haut
+nav:
+  - { title: About, url: / }
+  - { title: Publications, url: /publications/ }
+  - { title: Work in progress, url: /work/ }
+  - { title: CV, url: /cv/ }
+  - { title: Outreach, url: /dissemination/ }
 
+# Thèmes de recherche affichés sur la page d'accueil
+interests:
+  - Economics of education
+  - Educational inequalities
+  - Private and public schooling
+  - Higher education
+  - Life-course trajectories
+  - Labour market entry
+  - Urban mobility and transport
+
+# ------------------------------------------------------------------
+#  Réglages techniques (inutile d'y toucher)
+# ------------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
 exclude:
   - README.md
   - _archive

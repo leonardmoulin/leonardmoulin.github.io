@@ -1,0 +1,19 @@
+{% assign a = site.author %}
+<div class="profile">
+  <a class="avatar" href="{{ '/' | relative_url }}" aria-label="Home">
+    {% if a.photo %}<img src="{{ a.photo | relative_url }}" alt="{{ a.name }}">{% else %}<span class="initials">LM</span>{% endif %}
+  </a>
+  <div class="profile-text">
+    <p class="name"><a href="{{ '/' | relative_url }}">{{ a.name }}</a></p>
+    <p class="position">{{ a.position }}</p>
+    <ul class="affiliations">
+      {% for af in a.affiliations %}<li>{% if af.url %}<a href="{{ af.url }}">{{ af.name }}</a>{% else %}{{ af.name }}{% endif %}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+<ul class="contact">
+  <li><a href="mailto:{{ a.email }}">{% include icon.html name="email" %}<span>{{ a.email }}</span></a></li>
+  {% if a.location %}<li class="plain">{% include icon.html name="location" %}<span>{{ a.location }}</span></li>{% endif %}
+  {% if a.cv_pdf %}<li><a href="{{ a.cv_pdf | relative_url }}">{% include icon.html name="cv" %}<span>Curriculum vitae (PDF)</span></a></li>{% endif %}
+  {% for l in site.links %}<li><a href="{{ l.url }}">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a></li>{% endfor %}
+</ul>

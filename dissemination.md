@@ -1,7 +1,8 @@
 ---
-layout: page
+layout: default
 title: Scientific dissemination
 permalink: /dissemination/
+lead: "Talks, interviews and media appearances."
 ---
 
 

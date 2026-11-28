@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{{ content }}
+
+<ol class="entries">
+  {% for p in site.data.work %}{% include pub.html p=p %}{% endfor %}
+</ol>

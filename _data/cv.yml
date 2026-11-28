@@ -1,0 +1,37 @@
+# Contenu de la page « CV ».
+#   years : période affichée dans la marge ; text : description (Markdown accepté : *italique*, **gras**, [lien](https://...))
+
+- section: Current position
+  items:
+  - years: Since 2025
+    text: "Associate researcher, Érudite (CNRS EA 437)."
+  - years: Since 2016
+    text: "Tenured researcher, Ined (UR9)."
+- section: Past positions
+  items:
+  - years: "2023"
+    text: "Visiting researcher, Politecnico di Milano."
+  - years: 2015–2016
+    text: "Temporary lecturer and research assistant (ATER), University of Paris 13."
+  - years: "2015"
+    text: "Visiting researcher, Centre d'études de l'emploi."
+  - years: 2014–2015
+    text: "Temporary lecturer and research assistant, University of Paris 7."
+- section: Qualifications and accreditations
+  items:
+  - years: "2025"
+    text: "National qualification for appointment as full professor, section 05 – economics."
+  - years: "2016"
+    text: "National qualification for appointment as associate professor, section 70 – education sciences."
+  - years: "2015"
+    text: "National qualification for appointment as associate professor, section 05 – economics & section 19 – sociology and demography."
+- section: Education
+  items:
+  - years: "2024"
+    text: "Accreditation to supervise research (HDR), University Paris-Est Créteil. *From School to Adulthood: Individual Trajectories and Inequalities* (in French). Academic committee: Liliane Bonnal, Denis Fougère, Pauline Givord, Yannick L'Horty, Pierre-Michel Menger, Florent Sari (director), Anne Solaz, François-Charles Wolff."
+  - years: 2011–2014
+    text: "Ph.D. in economics, University of Paris 13. *Tuition Fees in Higher Education: Issues, Limitations and Perspectives* (in French). Thesis committee: Philippe Aghion, David Flacher (director), Jean-François Giret, Hugo Harari-Kermadec (co-director), Laurent Lesnard and Hélène Zajdela. Very honourable distinction with unanimous congratulations from the jury."
+  - years: 2009–2011
+    text: "Master's degree, Paris School of Economics."
+  - years: 2008–2011
+    text: École normale supérieure of Cachan.

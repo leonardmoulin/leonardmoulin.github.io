@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% if site.author.cv_pdf %}
+<p><a class="button" href="{{ site.author.cv_pdf | relative_url }}">{% include icon.html name="pdf" %} Download full CV (PDF)</a></p>
+{% endif %}
+
+{{ content }}
+
+{% for s in site.data.cv %}
+<section class="block">
+  <h2>{{ s.section }}</h2>
+  <ol class="entries cv">
+    {% for i in s.items %}
+    <li class="entry">
+      <span class="entry-year">{{ i.years }}</span>
+      <div class="entry-body"><p>{{ i.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}

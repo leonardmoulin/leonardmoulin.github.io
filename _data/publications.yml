@@ -1,0 +1,327 @@
+# Publications affichées sur la page « Publications ».
+# Pour ajouter une publication : copier un bloc (de « - title » jusqu'à « year »), le coller
+# en haut de la bonne rubrique et modifier le texte. Respecter l'indentation (2 espaces).
+#   title     : titre de l'article
+#   url       : lien (DOI de préférence) ; supprimer la ligne s'il n'y en a pas
+#   coauthors : co-auteurs, sans « with » ; supprimer la ligne si article en solo
+#   details   : revue (entre *astérisques* pour l'italique), année, volume, pages
+#   year      : année affichée dans la marge
+
+- section: Peer-reviewed publications
+  items:
+  - title: "Grade retention and long-term outcomes: Evidence from French data"
+    url: "https://doi.org/10.1007/s00181-026-02957-8"
+    coauthors: Florent Sari
+    details: "*Empirical Economics*, forthcoming"
+    year: Forthcoming
+  - title: "Publicly funded private schools and academic achievement: A comparative analysis of PISA data in European countries"
+    url: "https://doi.org/10.1002/berj.70161"
+    coauthors: Priya Maurya and Denis Fougère
+    details: "*British Educational Research Journal*, 2026, online first"
+    year: "2026"
+  - title: "Digital instructional leadership and teaching practices in an emergency context: Evidence from Italy"
+    url: "https://doi.org/10.1177/17411432241259824"
+    coauthors: Mara Soncin
+    details: "*Educational Management Administration & Leadership*, 2026, vol. 54 n°2, p. 325-344"
+    year: "2026"
+  - title: "Private vs. public schooling: The role of school composition?"
+    url: "https://doi.org/10.1016/j.ijer.2025.102863"
+    coauthors: Elke Claes
+    details: "*International Journal of Educational Research*, 2026, vol. 135, 102863"
+    year: "2026"
+  - title: "Shifting preferences: COVID-19 and higher education application"
+    url: "https://doi.org/10.1080/00036846.2025.2536753"
+    coauthors: Étienne Dagorn and Elena Meroni
+    details: "*Applied Economics*, 2025, online first"
+    year: "2025"
+  - title: "Evaluating the effectiveness of two Milan's congestion limitation policies: Charge increase and vehicle type limitation"
+    url: "https://doi.org/10.1016/j.tranpol.2025.02.006"
+    coauthors: Valeria Maria Urbano
+    details: "*Transport Policy*, 2025, vol. 165, p. 17-27"
+    year: "2025"
+  - title: Persistent impacts of the COVID-19 pandemic on student outcomes in Italy
+    url: "https://doi.org/10.1016/j.rie.2025.101031"
+    coauthors: Mara Soncin
+    details: "*Research in Economics*, 2025, vol. 79 n°2, 101031"
+    year: "2025"
+  - title: Dropping out of university in response to the COVID-19 pandemic
+    url: "https://doi.org/10.1016/j.econedurev.2024.102604"
+    coauthors: Étienne Dagorn
+    details: "*Economics of Education Review*, 2025, vol. 104, 102604"
+    year: "2025"
+  - title: "Cycling in the aftermath of COVID-19: An empirical estimation of the social dynamics of bicycle adoption in Paris"
+    url: "https://doi.org/10.1016/j.trip.2024.101115"
+    coauthors: Guilhem Lecouteux
+    details: "*Transportation Research Interdisciplinary Perspectives*, 2024, vol. 25, 101115"
+    year: "2024"
+  - title: "In the eye of the storm: the disrupted career paths of young people in the wake of COVID-19?"
+    url: "https://doi.org/10.1515/bejeap-2023-0283"
+    coauthors: Sabina Issehnane
+    details: "*The B.E. Journal of Economic Analysis & Policy*, 2024, vol. 24 n°2, p. 565-596"
+    year: "2024"
+  - title: What are the medium-term educational and labor market effects of private schooling?
+    url: "https://doi.org/10.1080/00036846.2023.2165620"
+    details: "*Applied Economics*, 2023, vol. 55 n°57, p. 6759-6775"
+    year: "2023"
+  - title: Private schooling and unhealthy lifestyle in France
+    url: "https://doi.org/10.1080/13504851.2022.2083560"
+    details: "*Applied Economics Letters*, 2023, vol. 30 n°14, p. 1891-1895"
+    year: "2023"
+  - title: Do private schools increase academic achievement? Evidence from France
+    url: "https://doi.org/10.1080/09645292.2022.2061428"
+    details: "*Education Economics*, 2023, vol. 31 n°2, p. 247-274"
+    year: "2023"
+  - title: What is the short-term impact of decreasing the speed limit for motor vehicles on bicycle commuting? Evidence from French cities during Covid-19 pandemic
+    url: "https://doi.org/10.1515/bejeap-2022-0299"
+    details: "*The B.E. Journal of Economic Analysis & Policy*, 2023, vol. 23 n°1, p. 261-269"
+    year: "2023"
+  - title: Couple formation is prolonged not postponed. New Paths to Union Formation in Contemporary France
+    url: "https://doi.org/10.1007/s10680-022-09629-0"
+    coauthors: Marie Bergström
+    details: "*European Journal of Population*, 2022, vol. 38 n°5, p. 975-1008"
+    year: "2022"
+  - title: "Genèses et conséquences des transformations récentes de l'enseignement supérieur"
+    url: "https://journals.openedition.org/rhsh/7210"
+    details: "*Revue d'histoire des sciences humaines*, 2022, vol. 40, p. 257-274"
+    year: "2022"
+  - title: "How inequalities in academic performance evolve in lower secondary school in France: A longitudinal follow-up of students"
+    url: "https://www.cairn-int.info/article-E_POPU_1904_0551--how-inequalities-in-academic.htm"
+    coauthors: Joanie Cayouette-Remblière
+    details: "*Population-E*, 2019, vol. 74 n°4, p. 507-540"
+    year: "2019"
+  - title: Comment évoluent les inégalités de performances scolaires au collège ? Un suivi longitudinal des élèves entre la 6e et la 3e
+    url: "https://www.cairn.info/revue-population-2019-4-page-551.htm"
+    coauthors: Joanie Cayouette-Remblière
+    details: "*Population-F*, 2019, vol. 74 n°4, p. 551-586"
+    year: "2019"
+  - title: Les trajectoires socialement et spatialement différenciées des étudiants franciliens
+    url: "https://journals.openedition.org/formationemploi/6845"
+    coauthors: Leïla Frouillou
+    details: "*Formation emploi*, 2019, vol. 135 n°1, p. 7-28"
+    year: "2019"
+  - title: "Régime par répartition dans l'enseignement supérieur : fondements théoriques et estimations empiriques"
+    url: "https://journals.openedition.org/ei/6233"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "*Économie et institutions*, 2018, vol. 27, p. 1-30"
+    year: "2018"
+  - title: "Les trajectoires des demandeurs d'emploi passés par l'activité réduite : une analyse croisée quantitative et qualitative"
+    url: "https://classiques-garnier.com/socio-economie-du-travail-2018-1-n-3-discontinuites-de-l-emploi-et-indemnisation-du-chomage-discontinuity-in-employment-and-unemployment-insurance-les-trajectoires-des-demandeurs-d-emploi-passes-par-l-activite-reduite.html"
+    coauthors: "Sabina Issehnane, Fabrice Gilles and Leila Oumeddour"
+    details: "*Socio-économie du travail*, 2018, vol. 3 n°1, p. 31-68"
+    year: "2018"
+  - title: "Happiness, health and well-being in a life course perspective: quantitative data collection and analysis of sequences of subjective indicators"
+    url: "https://senshu-u.repo.nii.ac.jp/?action=repository_uri&item_id=10423&file_id=32&file_no=1"
+    coauthors: "Eva Lelièvre, Sophie Le Coeur and Nicolas Robette"
+    details: "*Social Well-Being Review*, 2017, vol. 4, p. 53-64"
+    year: "2017"
+  - title: "Tuition fees and social segregation: lessons from a natural experiment at the University of Paris 9-Dauphine"
+    url: "https://doi.org/10.1080/00036846.2016.1148253"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "*Applied Economics*, 2016, vol. 48 n°40, p. 3861-3876"
+    year: "2016"
+  - title: "De la mise en concurrence à la mise en marché de l'enseignement supérieur"
+    url: "http://formationemploi.revues.org/4590"
+    coauthors: Hugo Harari-Kermadec
+    details: "*Formation emploi*, 2015, vol. 132, p. 91-103"
+    year: "2015"
+  - title: To gain or not to lose? Tuition fees for loss averse students
+    url: "http://www.accessecon.com/Pubs/EB/2015/Volume35/EB-15-V35-I2-P103.pdf"
+    coauthors: Guilhem Lecouteux
+    details: "*Economics Bulletin*, 2015, vol. 35 n°2, p. 1005-1019"
+    year: "2015"
+  - title: "Frais d'inscription dans l'enseignement supérieur et régimes d'Etat-providence : une analyse comparative"
+    url: "https://www.cairn.info/revue-education-et-societes-2015-2-page-119.htm"
+    details: "*Education et sociétés*, 2015, vol. 36 n°2, p. 119-141"
+    year: "2015"
+  - title: "Faut-il (vraiment) augmenter les frais d'inscription à l'université ?"
+    url: "https://www.cairn.info/revue-francaise-d-economie-2012-3-page-145.htm"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "*Revue française d'économie*, 2012, vol. 27 n°3, p. 145-183"
+    year: "2012"
+- section: Books
+  items:
+  - title: "Arrêtons les frais ! Pour un enseignement supérieur gratuit et émancipateur"
+    url: "http://www.raisonsdagir-editions.org/catalogue/arretons-les-frais/"
+    coauthors: "Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta"
+    details: "Raisons d'agir, 2015, Paris, 156 p"
+    year: "2015"
+- section: Book chapters
+  items:
+  - title: Academic resilience and policy reform in France
+    url: "https://doi.org/10.4324/9781003608806-5"
+    coauthors: Priya Maurya
+    details: "in Volante Louis, De Witte Kristof, Giancola Orazio, Salmieri Luca, Klinger Don A. (eds.), *Risk, Resilience, and Recovery Across Global Education Systems*, 2026, Routledge, p. 30-50"
+    year: "2026"
+  - title: "Le financement de l'enseignement supérieur, outil de sélection ou d'émancipation ?"
+    coauthors: David Flacher
+    details: "in Gargani Julien, Jacq Annick (eds.), *Choisir ou être choisi. Approches critiques de la sélection*, 2025, MSH Paris-Saclay Éditions, n°14, p. 161-176"
+    year: "2025"
+  - title: "Quels sont les effets de la pandémie de Covid-19 sur l'insertion professionnelle des jeunes ?"
+    coauthors: Sabina Issehnane
+    details: "in Couppié Thomas, Épiphane Dominique, Joseph Olivier, Personnaz Elsa (eds.), *Après la formation initiale : les vicissitudes du parcours professionnel*, 2024, Céreq Échanges, n°25, p. 29-40"
+    year: "2024"
+  - title: "Analyser les trajectoires universitaires d'étudiants en AES et en droit pour saisir les différences entre universités en Île-de-France (base SISE)"
+    coauthors: Leïla Frouillou
+    details: "in Cordazzo Philippe (ed.), *[Parcours d'étudiants. Sources, enjeux et perspectives de recherche](https://www.ined.fr/fr/publications/editions/grandes-enquetes/parcours-d-etudiants/)*, 2019, Collection Grandes Enquêtes de l'Ined, p. 59-74"
+    year: "2019"
+  - title: "Marchandisation ou gratuité dans l'enseignement supérieur"
+    coauthors: "David Flacher, Hugo Harari-Kermadec and Cécilia Rikap"
+    details: "in Bance Philippe, Fournier Jacques (eds.), *[Éducation et intérêt général](http://purh.univ-rouen.fr/node/1243)*, 2019, Presses universitaires de Rouen et du Havre, Chapitre 28, p. 573-594"
+    year: "2019"
+  - title: "D'une éducation par « capitalisation » à une éducation par « répartition »"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "in Abecassis Philippe, Coutinet Nathalie (eds.), *[Économie sociale : crises et renouveaux](https://pul.uclouvain.be/book/?GCOI=29303100784060)*, 2015, Presses Universitaires de Louvain, vol. 5, p. 343-350"
+    year: "2015"
+  - title: "Frais d'inscription et parcours des étudiants dans l'enseignement supérieur"
+    coauthors: "Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta"
+    details: "in Boudesseul Gérard et al. (eds.), *[Réussite scolaire, réussite professionnelle, l'apport des données longitudinales](http://www.cereq.fr/index.php/publications/Relief/Reussite-scolaire-reussite-professionnelle-l-apport-des-donnees-longitudinales.XXIes-journees-d-etude-sur-les-donnees-longitudinales-dans-l-analyse-du-marche-du-travail-Dijon-19-20-juin-2014)*, 2014, Relief - Céreq, n°48, p. 139-151"
+    year: "2014"
+  - title: "Contributory education scheme: theoretical basis and application"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "in Caparrós Ruiz Antonio (ed.), *[Investigaciones de economia de la educacion](http://repec.economicsofeducation.com/2011malaga/malaga2011.pdf)*, 2011, vol. 6, p. 495-502"
+    year: "2011"
+- section: Book reviews
+  items:
+  - title: "Aurélien Casta. Un salaire étudiant : financement et démocratisation des études"
+    url: "https://www.cairn.info/revue-francaise-de-socio-economie-2018-1-page-287.htm"
+    details: "*Revue française de socio-économie*, 2018, vol. 20 n°1, p. 298-300"
+    year: "2018"
+  - title: "Charle Christophe & Soulié Charles (dir). « La dérégulation universitaire. La construction étatisée des « marchés » des études supérieures dans le monde »"
+    url: "https://rfp.revues.org/4910"
+    details: "2016, *Revue française de pédagogie*, vol. 193, p. 105-107"
+    year: "2016"
+  - title: "Compte-rendu de « La destruction de l'université française », de Christophe Granger"
+    url: "http://www.contretemps.eu/compte-rendu-de-la-destruction-de-luniversite-francaise-de-christophe-granger/"
+    details: "2016, *Contretemps*, online"
+    year: "2016"
+  - title: "Léonard Moulin, Frais d'inscription dans l'enseignement supérieur : enjeux, limites et perspectives"
+    url: "https://www.cairn.info/revue-francaise-de-socio-economie-2016-1-page-279.htm"
+    details: "2016, *Revue française de socio-économie*, vol. 16 n°1, p. 282-283"
+    year: "2016"
+  - title: "Richard Münch. Academic Capitalism: Universities in the Global Struggle for Excellence"
+    url: "http://www.soclabo.org/index.php/laboratorium/article/view/479/1163"
+    details: "2014, *Laboratorium: Russian Review of Social Research*, vol. 6 n°3, p. 154-156"
+    year: "2014"
+  - title: "Léonard Moulin, Frais d'inscription dans l'enseignement supérieur : enjeux, limites et perspectives"
+    url: "http://regulation.revues.org/10855"
+    details: "2014, *Revue de la régulation*, vol. 16, online"
+    year: "2014"
+- section: Other publications
+  items:
+  - title: "Scolarité : Le privé fait-il mieux que le public ?"
+    details: "*The Conversation*, 2025, online"
+    year: "2025"
+  - title: "Enseignement supérieur : plaidoyer pour un nouveau modèle"
+    url: "https://www.franceforum.eu/product-page/france-forum-n-414-Jeunesses"
+    details: "*France Forum*, 2023, n°414, p. 70-72"
+    year: "2023"
+  - title: "Quels ont été les effets de la pandémie sur l'abandon des études à l'université ?"
+    url: "https://www.blog-afse.fr/billet/quels-ont-ete-les-effets-de-la-pandemie-sur-labandon-des-etudes-luniversite"
+    coauthors: Etienne Dagorn
+    details: "*Blog de l'AFSE*, 2023, online"
+    year: "2023"
+  - title: "Avec la pandémie, les abandons d'études ont-ils augmenté à l'université ?"
+    url: "https://theconversation.com/avec-la-pandemie-les-abandons-detudes-ont-ils-augmente-a-luniversite-217230"
+    coauthors: Etienne Dagorn
+    details: "*The Conversation*, 2023, online"
+    year: "2023"
+  - title: "Les allocations étudiantes au Danemark, un modèle à suivre ?"
+    url: "https://theconversation.com/les-allocations-etudiantes-au-danemark-un-modele-a-suivre-184497"
+    details: "*The Conversation*, 2022, online"
+    year: "2022"
+  - title: "Vers un financement privé ou public de l'enseignement supérieur ?"
+    url: "https://silogora.org/vers-un-financement-prive-ou-public-de-lenseignement-superieur/"
+    details: "*Silomag*, 2018, n°8, online"
+    year: "2018"
+  - title: "Comment la globalisation bouleverse l'université"
+    url: "https://theconversation.com/comment-la-globalisation-bouleverse-luniversite-97017"
+    coauthors: Leïla Frouillou and Hugo Harari-Kermadec
+    details: "*The Conversation*, 2018, online"
+    year: "2018"
+  - title: La mercantilización de la universidad francesa
+    url: "http://dialogossobreeducacion.cucsh.udg.mx/index.php/DSE/article/view/221/211"
+    coauthors: Eric Berr
+    details: "*Diálogos sobre educación*, 2017, vol. 8 n°14, p. 1-6"
+    year: "2017"
+  - title: "La mise en marché de l'Université"
+    url: "http://sciences-critiques.fr/la-mise-en-marche-de-luniversite/"
+    coauthors: Eric Berr
+    details: "*Sciences critiques*, 2017, online"
+    year: "2017"
+  - title: "Quels sont les effets de l'introduction de frais d'inscription dans les universités ? Une approche théorique et empirique"
+    url: "https://www.cairn.info/revue-regards-croises-sur-l-economie-2015-1-page-145.htm"
+    details: "*Regards croisés sur l'économie*, 2015, vol. 16, p. 145-161"
+    year: "2015"
+  - title: "Doit-on faire les frais des droits d'inscription ?"
+    url: "http://www.laviedesidees.fr/Doit-on-faire-les-frais-des-droits-d-inscription.html"
+    details: "*La vie des idées*, 2015, online"
+    year: "2015"
+  - title: "Instauration des frais d'inscription dans l'enseignement supérieur : limites et alternative"
+    url: "http://www.ladocumentationfrancaise.fr/ouvrages/3303330403846-la-fonction-publique-quelles-evolutions#book_sommaire"
+    coauthors: Séverine Chauvel
+    details: "*Cahiers français*, 2014, n°384, p. 67-71"
+    year: "2014"
+  - title: "Une hausse des frais d'inscription en France est-elle inéluctable ou même simplement souhaitable ?"
+    url: "https://www.cairn.info/revue-savoir-agir-2014-3-page-43.htm"
+    details: "*Savoir/agir*, 2014, vol. 29, p. 43-50"
+    year: "2014"
+  - title: "Frais de scolarité dans l'enseignement supérieur. Arguments et résistance internationale"
+    url: "http://www.contretemps.eu/frais-de-scolarite-dans-lenseignement-superieur-arguments-et-resistance-internationale/"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "*Contretemps*, 2012, online"
+    year: "2012"
+  - title: Économie formelle. Misère des théories orthodoxes
+    url: "http://www.contretemps.eu/economie-formelle/"
+    coauthors: Hugo Harari-Kermadec
+    details: "*Contretemps*, 2010, online"
+    year: "2010"
+- section: Research reports
+  items:
+  - title: Tracing Educational Inequalities in Primary and Secondary Schools. Insights from a Systematic Review of Longitudinal and Repeated Cross-sectional Studies
+    coauthors: Panagiotis Kampylis et al.
+    details: "LINEup WP2 - Deliverable 2.1, 2024, 88 p"
+    year: "2024"
+  - title: "Le recours à l'activité réduite : déterminants et trajectoires des demandeurs d'emploi"
+    url: "http://www.cee-recherche.fr/publications/rapport-de-recherche/le-recours-lactivite-reduite-determinants-et-trajectoires-des-demandeurs-demploi"
+    coauthors: "Fabrice Gilles, Sabina Issehnane, Leila Oumeddour and Florent Sari"
+    details: "Rapport de recherche, Cnam-CEET, 2016, vol. 99, 99 p"
+    year: "2016"
+  - title: "L'utilité sociale de la dépense publique"
+    url: "http://www.ires-fr.org/images/files/EtudesAO/UNSAEDUCATION/EtudeUnsa_education_utilite_de_la_depense_publique_Rapport_2016.pdf"
+    coauthors: "Denis Abecassis, Philippe Batifoulier, Nicolas Da Silva and Victor Duchesne"
+    details: "Études de l'agence d'objectifs de l'Ires, 2016, 334 p"
+    year: "2016"
+  - title: "Le recours à l'activité réduite : déterminants et trajectoires des demandeurs d'emploi"
+    url: "http://www.pole-emploi.org/statistiques-analyses/pratiques-et-impact-des-activites-reduites-@/30167/view-article-158262.html"
+    coauthors: "Fabrice Gilles, Sabina Issehnane, Leila Oumeddour and Florent Sari"
+    details: "*Pratiques et impact des activités réduites*, Collection études et recherches, Pôle emploi, n°8, p. 5-95"
+    year: "2016"
+- section: Miscellaneous
+  items:
+  - title: Comment se fabriquent des offres scolaires inégales ?
+    url: "https://www.ined.fr/fichier/s_rubrique/28321/dt241_education_inegalites.fr.pdf"
+    coauthors: Joanie Cayouette-Remblière and Fanny Jedlicki
+    details: "*Document de travail de l'Ined*, 2018, n°241, 114 p"
+    year: "2018"
+  - title: "« En marche » vers la destruction de l'université"
+    url: "https://www.atterres.org/wp-content/uploads/anciens/Note%20EA%20Universit%C3%A9_0.pdf"
+    coauthors: Eric Berr
+    details: "*Note des économistes atterrés*, 2018, 20 p"
+    year: "2018"
+  - title: "Financing higher education: a contributory scheme"
+    url: "https://ieb.ub.edu/wp-content/uploads/2018/04/2013-IEB-WorkingPaper-34.pdf"
+    coauthors: David Flacher and Hugo Harari-Kermadec
+    details: "*IEB Working Paper*, n°2013/34, 22 p"
+    year: "2013"
+- section: Ph.D. dissertation
+  items:
+  - title: "Frais d'inscription dans l'enseignement supérieur : enjeux, limites et perspectives"
+    url: "https://theses.hal.science/tel-01016251v2/document"
+    details: "Ph.D. dissertation, 2014, Université Paris 13, Paris, 362 p"
+    year: "2014"
+- section: Habilitation to supervise research (HDR)
+  items:
+  - title: "De l'école à l'âge adulte : trajectoires individuelles et inégalités"
+    details: "Habilitation à diriger des recherches (HDR), 2024, Université Paris Est-Créteil"
+    year: "2024"
+    url: files/HDR_Moulin_vol1.pdf
