@@ -1,0 +1,107 @@
+<!-- Source : https://leonardmoulin.site.ined.fr/fr/dissemination-scientifique/ — capture Wayback Machine du 2025-07-10 -->
+
+# Scientific dissemination
+
+## Video
+
+["Le choix de l’école privée : une stratégie éducative payante ?"](https://www.youtube.com/watch?v=ZMl2gP5G3eg&t=1182s), Colloque stratégies éducatives des familles, *Collège de France*, 17 December 2024.
+
+["Ecole et gratuité : la difficile équation ?"](https://www.6play.fr/le-1245-p_1056/12-45-du-jeudi-16-septembre-c_12892835), program Le 12 : 45, *M6*, 16 September 2021.
+
+["En route vers la destruction de l’université ?"](https://www.youtube.com/watch?v=hH6FreA-qCI), program L’éco à contre-courant, *Médiapart*, 14 April 2018.
+
+["Les Moyens de la fac"](http://www.hors-serie.net/Aux-Ressources/2017-10-07/Universite-Arretons-les-Frais--id266), program Hors-Série, *Arrêt sur images*, 7 October 2017.
+
+["Carte blanche à Léonard Moulin"](https://www.youtube.com/watch?v=ps4hf0lGXk8), Congrès 2017 de la Conférence des grandes écoles, *Rennes School of Business*, 6 October 2017.
+
+## Radio
+
+["Le journal de l’économie"](https://www.radioclassique.fr/podcasts-et-emissions/la-matinale-economique/journal-de-6h45/), program La matinale économique, *Radio Classique*, 9 March 2023.
+
+["Frais de scolarité en France - "On nous brise notre rêve""](https://www.medi1.com/episode/frais-de-scolarit%C3%A9-en-france----on-nous-brise-notre-r%C3%AAve--181297), program Eco sans frontières, *Medi 1 Radio*, 15 December 2018.
+
+["Frais de scolarité"](https://www.radiocampusparis.org/la-matinale-frais-de-scolarite-la-classe-americaine/), program La matinale de 19h, *Radio Campus Paris*, 12 December 2018.
+
+["Frais universitaires, faire payer plus pour accueillir plus ?"](http://www.rfi.fr/emission/20181123-augmentation-frais-universitaires-etudiants-etrangers-immigration), program Débat du jour, *RFI*, 23 November 2018.
+
+["Réforme de l’enseignement sup"](https://www.radiocampusparis.org/la-matinale-reforme-de-lenseignement-sup-b-east-18-04/#play), program La matinale de 19h, *Radio Campus Paris*, 18 April 2018.
+
+["Paroles de manifestants place de la Bastille"](https://www.francebleu.fr/emissions/le-reportage/107-1/paroles-de-manifestants-place-de-la-bastille), program France Bleu Paris matin, *France Bleu Paris*, 23 March 2018.
+
+["Université : sélection, inégalités, manque de moyens... Pour laisse la place à la privatisation ?"](http://aligrefm.org/programmes/les-emissions/voix-contre-oreille/voix-contre-oreille-24-janvier.html), program Voix contre oreille, *Aligre FM*, 24 January 2018.
+
+["Reportage : la dette étudiante pose-t-elle un problème en France ?"](https://www.franceinter.fr/emissions/on-n-arrete-pas-l-eco/on-n-arrete-pas-l-eco-30-septembre-2017), program On n’arrête pas l’éco, *France Inter*, 30 September 2017.
+
+["Présidentielle 2017 : quelles propositions des candidats pour l’enseignement supérieur et la recherche ?"](https://www.franceinter.fr/emissions/le-telephone-sonne/le-telephone-sonne-11-avril-2017), program Le téléphone sonne, *France Inter*, 11 April 2017.
+
+["Investissez l’avenir ! (5/5)](https://www.franceculture.fr/emissions/grantanfi-13-14/investissez-lavenir-55) », program Grantanfi, *France Culture*, 18 April 2014.
+
+["Investissez l’avenir ! (2/5) ](https://www.franceculture.fr/emissions/grantanfi-13-14/investissez-lavenir-25)», program Grantanfi, *France Culture*, 15 April 2014.
+
+## Press
+
+["Cinq ans après, les cicatrices d’une "génération Covid" : "Je ne me projette plus qu’à court terme"](https://www.lemonde.fr/campus/article/2025/03/25/cinq-ans-apres-les-cicatrices-d-une-generation-covid-je-ne-me-projette-plus-qu-a-court-terme_6585663_4401467.html#:~:text=Margaux%20Calsat%2C%20qui%20avait%20d%C3%BB,plus%20qu’%C3%A0%20court%20terme.), interview for *Le Monde (Campus)* by Alice Raybaud, online, 25 March 2025.
+
+["En école de commerce, l’endettement des étudiants s’aggrave : ’’Je n’ai pas le droit à l’erreur et plus vraiment de flexibilité dans le choix de mon orientation""](https://www.lemonde.fr/campus/article/2023/11/22/en-ecole-de-commerce-l-endettement-des-etudiants-s-aggrave-je-n-ai-pas-le-droit-a-l-erreur-et-plus-vraiment-de-flexibilite-dans-le-choix-de-mon-orientation_6201622_4401467.html), interview for *Le Monde (Campus) *by Iris Deroeux, p. 2-3, 23 November 2023.
+
+["Allocation étudiante : le modèle danois pourrait-il être transposé en France ?"](https://etudiant.lefigaro.fr/article/vie-etudiante/allocation-etudiante-le-modele-danois-pourrait-il-etre-transpose-en-france-20231005/), interview for *Le Figaro* by Jeanne Paturaud, online, 5 October 2023.
+
+["Rentrée étudiante 2022 : Des chiffres "délirants" dans l’enquête de l’Unef ? Non, mais deux "erreurs de recopiage""](https://www.20minutes.fr/economie/3339155-20220906-rentree-etudiante-2022-chiffres-delirants-enquete-unef-non-deux-erreurs-recopiage), interview for *20 minutes* by Emilie Jehanno, online, 7 September 2022.
+
+["Les allocations étudiantes au Danemark, un modèle à suivre ?"](https://www.latribune.fr/opinions/tribunes/les-allocations-etudiantes-au-danemark-un-modele-a-suivre-927317.html), *La Tribune*, 18 August 2022.
+
+["La France devrait-elle s’inspirer du système d’allocations étudiantes du Danemark ?"](https://www.ouest-france.fr/leditiondusoir/2022-06-29/la-france-devrait-elle-s-inspirer-du-systeme-d-allocations-etudiantes-du-danemark-4ad1f0b7-db36-43a4-a80b-285c00412678), *Ouest France*, p. 16, 29 June 2022.
+
+["Budget : les universités voient rouge"](https://www.alternatives-economiques.fr/budget-universites-rouge/00087910), interview for *Alternatives économiques *by Mignot Eva, online, 21 January 2019.
+
+["Que cache l’augmentation des frais d’inscription pour les étudiants étrangers ?"](https://www.lesinrocks.com/2018/12/24/actualite/que-cache-laugmentation-des-frais-dinscription-pour-les-etudiants-etrangers-111154209/), interview for *Les Inrockuptibles *by Mathieu Dejean, online, 24 December 2018.
+
+["Madame la Ministre, n’instaurez pas de sélection par l’argent à l’université !"](https://blogs.mediapart.fr/edition/les-invites-de-mediapart/article/141218/madame-la-ministre-n-instaurez-pas-de-selection-par-l-argent-luniversite), with David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta, *Médiapart*, online, 14 December 2018.
+
+["Hausse des frais d’inscription pour les étudiants extra-communautaires : l’arbre qui cache la forêt"](https://www.marianne.net/debattons/blogs/les-economistes-atterres/hausse-des-frais-d-inscription-pour-les-etudiants-extra), with David Flacher and Hugo Harari-Kermadec, *Marianne*, online, 4 décembre 2018.
+
+["La marchandisation des études contre la démocratisation de l’enseignement supérieur"](https://blogs.mediapart.fr/les-economistes-atterres/blog/291118/la-marchandisation-des-etudes-contre-la-democratisation-de-l-enseignement-superieur), with Éric Berr, *Médiapart*, online, 29 November 2018.
+
+["Vers des études payantes pour tous ?"](https://www.liberation.fr/debats/2018/11/20/vers-des-etudes-payantes-pour-tous_1693144), with David Flacher and Hugo Harari-Kermadec, *Libération*, online, 20 November 2018.
+
+["Promesses déçues : comment les étudiants boursiers ont été lésés par Parcoursup"](https://www.marianne.net/societe/promesses-decues-comment-les-etudiants-boursiers-ont-ete-leses-par-parcoursup), interview for *Marianne *by Alexandra Saviana, online, 13 June 2018.
+
+["Va-t-on bientôt payer ses études de licence ?"](https://www.liberation.fr/debats/2018/05/29/va-t-on-bientot-payer-ses-etudes-en-licence_1655101), with David Flacher and Hugo Harari-Kermadec, *Libération*, n° 11509, p. 22, 29 May 2018.
+
+[""Un peu d’ordre [social], s’il vous plait""](https://www.lagedefaire-lejournal.fr/enseignement-superieur-dordre-social/), with Sabina Issehnane, *L’âge de faire*, n°125, p. 14, December 2017.
+
+["Sélection à l’université : une "solution" en trompe-l’oeil"](https://blogs.mediapart.fr/les-economistes-atterres/blog/141117/selection-luniversite-une-solution-en-trompe-loeil), with Sabina Issehnane, *Médiapart*, online, 14 November 2017.
+
+["Une allocation universelle d’autonomie pour les étudiants"](http://www.liberation.fr/debats/2017/04/11/une-allocation-universelle-d-autonomie-pour-les-etudiants_1562026), with David Flacher and Hugo Harari-Kermadec, *Libération*, n° 11163, p. 25, 12 April 2017.
+
+["Campagne présidentielle : quel avenir pour l’enseignement supérieur et la recherche ?"](https://www.marianne.net/debattons/blogs/les-economistes-atterres/campagne-presidentielle-quel-avenir-pour-l-enseignement), *Marianne*, online, 28 March 2017.
+
+["Pour une allocation d’autonomie universelle pour les étudiants"](http://www.slate.fr/story/139181/allocation-autonomie-universelle-etudiants), with David Flacher and Hugo Harari-Kermadec, *Slate*, online, 19 March 2017.
+
+["Dans la théorie du capital humain, l’éducation est une activité économique individuelle"](http://www.lalettredeleducation.fr/Leonard-Moulin-Dans-la-theorie-du.html), *Le Monde* -- *La lettre de l’éducation*, online, 27 February 2017.
+
+["Enseignement supérieur : quelle alternative à la flambée des frais d’inscription ?"](https://blogs.mediapart.fr/edition/les-invites-de-mediapart/article/110716/enseignement-superieur-quelle-alternative-la-flambee-des-frais-d-inscriptio), with Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta, *Médiapart*, online, 11 July 2016.
+
+["Université, droits d’inscription : si l’on imaginait l’enseignement supérieur gratuit ?"](http://leplus.nouvelobs.com/contribution/1536732-universite-droits-d-inscription-si-l-on-imaginait-l-enseignement-superieur-gratuit.html), *L’Obs*, online, 7 July 2016.
+
+["Sauvons l’Université française"](http://www.marianne.net/les-eco-att/sauvons-universite-francaise-100240476.html), with Éric Berr, *Marianne*, online, 19 February 2016.
+
+- "Les économistes qui défendent les frais d’inscription et les prêts à remboursement conditionnel se trompent !", with David Flacher, Hugo Harari-Kermadec and Sabina Issehnane, *AEF*, n°513553, 6 January 2016.
+
+["Léonard Moulin : “Il faut arrêter de voir l’éducation comme un coût""](http://www.letudiant.fr/educpros/entretiens/leonard-moulin-chercheur-en-economie-il-faut-arreter-de-voir-l-education-comme-un-cout.html), interview for *EducPros* by Natacha Lefauconnier, online, 26 June 2015.
+
+["L’école est-elle encore une priorité ?"](http://www.marianne.net/les-eco-att/Debat-des-Atterres-L-ecole-est-elle-encore-une-priorite_a33.html), with Sabina Issehnane, *Marianne*, online, 6 October 2014.
+
+["Trop chère université !"](http://www.liberation.fr/societe/2014/06/17/trop-chere-universite_1043656), with Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta, *Libération*, n°10291, p. 24, 17 June 2014.
+
+["Enseignement supérieur : l’augmentation des frais d’inscription est dangereuse"](http://rue89.nouvelobs.com/blog/chez-les-economistes-atterres/2014/02/26/enseignement-superieur-laugmentation-des-frais-dinscription-est-dangereuse-232381), with Sabina Issehnane, *Rue 89*, online, 26 February 2014.
+
+["Etudiants : vos frais d’inscription vont augmenter !"](https://blogs.mediapart.fr/edition/les-batailles-de-legalite/article/280114/etudiants-vos-frais-d-inscription-vont-augmenter), with David Flacher, Hugo Harari-Kermadec and Sabina Issehnane, *Médiapart*, online, 28 January 2014.
+
+["Se prostituer pour payer ses frais de scolarité ?"](http://www.liberation.fr/societe/2013/01/09/se-prostituer-pour-payer-ses-frais-de-scolarite_872789), with Elsa Boulet, David Flacher and Hugo Harari-Kermadec, *Libération*, n°9848, p. 20, 9 January 2013.
+
+["Enseignement supérieur : une machine à reproduire les inégalités ?"](https://www.marianne.net/societe/10-enseignement-superieur-une-machine-reproduire-les-inegalites), with David Flacher and Hugo Harari-Kermadec, *Marianne*, n°773, p. 120, 11 February 2012.
+
+## Other
+
+[In our researchers’ own words](https://www.ined.fr/en/everything_about_population/demographic-facts-sheets/researchers-words/leonard-moulin/), Ined, online, January 2017.

@@ -1,0 +1,25 @@
+title: Léonard Moulin
+description: Researcher at Ined (Institut national d'études démographiques)
+email: leonard.moulin@ined.fr
+author: Léonard Moulin
+lang: en
+
+# Thème pris en charge nativement par GitHub Pages (aucune installation nécessaire)
+theme: minima
+
+# Pages affichées dans le menu, dans cet ordre
+header_pages:
+  - publications.md
+  - work.md
+  - cv.md
+  - dissemination.md
+
+# Liens sociaux affichés en bas de page (décommenter et compléter si besoin)
+# minima:
+#   social_links:
+#     linkedin: votre-identifiant
+#     github: votre-identifiant
+
+exclude:
+  - README.md
+  - _archive
