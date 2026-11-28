@@ -19,7 +19,7 @@ author:
   email: leonard.moulin@ined.fr
   # Photo : déposer le fichier dans assets/img/ puis indiquer son nom ici,
   # par exemple  photo: assets/img/photo.jpg   (sinon les initiales s'affichent)
-  photo:
+  photo: https://github.com/leonardmoulin.png?size=400
   # CV en PDF : déposer le fichier dans files/ puis indiquer son nom ici,
   # par exemple  cv_pdf: files/CV_Moulin.pdf   (sinon le bouton n'apparaît pas)
   cv_pdf:
