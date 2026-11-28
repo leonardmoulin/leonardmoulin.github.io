@@ -28,11 +28,11 @@ author:
 # icônes disponibles : scholar, orcid, repec, linkedin, bluesky, github, link
 links:
   - { label: "IDEAS / RePEc", url: "https://ideas.repec.org/f/pmo756.html", icon: repec }
-  # - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=XXXX", icon: scholar }
+  - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=2L2Uo08AAAAJ", icon: scholar }
   # - { label: "ORCID", url: "https://orcid.org/0000-0000-0000-0000", icon: orcid }
   # - { label: "LinkedIn", url: "https://www.linkedin.com/in/XXXX", icon: linkedin }
   # - { label: "Bluesky", url: "https://bsky.app/profile/XXXX", icon: bluesky }
-  - { label: "GitHub", url: "https://github.com/leonardmoulin", icon: github }
+  # - { label: "GitHub", url: "https://github.com/leonardmoulin", icon: github }
 
 # Menu du haut
 nav:
