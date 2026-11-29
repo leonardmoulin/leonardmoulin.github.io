@@ -23,7 +23,8 @@ layout: default
     <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
   </div>
   <ol class="entries">
-    {% assign recent = site.data.publications[0].items | slice: 0, 4 %}
+    {% assign peer = site.data.publications | where: "section", "Peer-reviewed publications" | first %}
+    {% assign recent = peer.items | slice: 0, 4 %}
     {% for p in recent %}{% include pub.html p=p %}{% endfor %}
   </ol>
 </section>
