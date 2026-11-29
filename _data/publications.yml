@@ -7,13 +7,6 @@
 #   details   : revue (entre *astérisques* pour l'italique), année, volume, pages
 #   year      : année affichée dans la marge
 
-- section: Books
-  items:
-  - title: "Arrêtons les frais ! Pour un enseignement supérieur gratuit et émancipateur"
-    url: "http://www.raisonsdagir-editions.org/catalogue/arretons-les-frais/"
-    coauthors: "Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta"
-    details: "Raisons d'agir, 2015, Paris, 156 p"
-    year: "2015"
 - section: Peer-reviewed publications
   items:
   - title: "Grade Retention and Long-Term Outcomes: Evidence from French Data"
@@ -145,6 +138,13 @@
     coauthors: David Flacher and Hugo Harari-Kermadec
     details: "*Revue française d'économie*, 2012, vol. 27 n°3, p. 145-183"
     year: "2012"
+- section: Books
+  items:
+  - title: "Arrêtons les frais ! Pour un enseignement supérieur gratuit et émancipateur"
+    url: "http://www.raisonsdagir-editions.org/catalogue/arretons-les-frais/"
+    coauthors: "Séverine Chauvel, Pierre Clément, David Flacher, Hugo Harari-Kermadec, Sabina Issehnane and Ugo Palheta"
+    details: "Raisons d'agir, 2015, Paris, 156 p"
+    year: "2015"
 - section: Book chapters
   items:
   - title: Academic Resilience and Policy Reform in France
