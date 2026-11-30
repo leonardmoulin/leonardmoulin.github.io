@@ -18,14 +18,13 @@ lead: "Talks, interviews and media appearances."
 ## Radio
 
 - "Journal de 8h", *France Culture*, 5 October 2026.
-- "Démographie scolaire en baisse : faut-il s’inquiéter pour l’avenir de l’école ?", program Je pense donc j’agis, *RCF*, 16 April 2026.
+- ["Démographie scolaire en baisse : faut-il s’inquiéter pour l’avenir de l’école ?"](https://www.rcf.fr/articles/actualite/demographie-scolaire-en-baisse-fautil-sinquieter-pour-lavenir-de-lecole), program Je pense donc j’agis, *RCF*, 16 April 2026.
 - "5 ans après le Covid : une génération d’élèves sacrifiée en Europe ?", program Les Chantiers de la recherche, Les Matins, *France Culture*, 17 December 2025.
 - ["Le journal de l’économie"](https://www.radioclassique.fr/podcasts-et-emissions/la-matinale-economique/journal-de-6h45/), program La matinale économique, *Radio Classique*, 9 March 2023.
 - ["Frais de scolarité en France - "On nous brise notre rêve""](https://www.medi1.com/episode/frais-de-scolarit%C3%A9-en-france----on-nous-brise-notre-r%C3%AAve--181297), program Eco sans frontières, *Medi 1 Radio*, 15 December 2018.
 - ["Frais de scolarité"](https://www.radiocampusparis.org/la-matinale-frais-de-scolarite-la-classe-americaine/), program La matinale de 19h, *Radio Campus Paris*, 12 December 2018.
 - ["Frais universitaires, faire payer plus pour accueillir plus ?"](http://www.rfi.fr/emission/20181123-augmentation-frais-universitaires-etudiants-etrangers-immigration), program Débat du jour, *RFI*, 23 November 2018.
 - ["Réforme de l’enseignement sup"](https://www.radiocampusparis.org/la-matinale-reforme-de-lenseignement-sup-b-east-18-04/#play), program La matinale de 19h, *Radio Campus Paris*, 18 April 2018.
-- ["Paroles de manifestants place de la Bastille"](https://www.francebleu.fr/emissions/le-reportage/107-1/paroles-de-manifestants-place-de-la-bastille), program France Bleu Paris matin, *France Bleu Paris*, 23 March 2018.
 - ["Université : sélection, inégalités, manque de moyens... Pour laisse la place à la privatisation ?"](http://aligrefm.org/programmes/les-emissions/voix-contre-oreille/voix-contre-oreille-24-janvier.html), program Voix contre oreille, *Aligre FM*, 24 January 2018.
 - ["Reportage : la dette étudiante pose-t-elle un problème en France ?"](https://www.franceinter.fr/emissions/on-n-arrete-pas-l-eco/on-n-arrete-pas-l-eco-30-septembre-2017), program On n’arrête pas l’éco, *France Inter*, 30 September 2017.
 - ["Présidentielle 2017 : quelles propositions des candidats pour l’enseignement supérieur et la recherche ?"](https://www.franceinter.fr/emissions/le-telephone-sonne/le-telephone-sonne-11-avril-2017), program Le téléphone sonne, *France Inter*, 11 April 2017.
@@ -34,19 +33,19 @@ lead: "Talks, interviews and media appearances."
 
 ## Press
 
-- "Lycéens en colère : l’Éducation nationale ne manque pas de moyens, elle les perd en route, la vérité par les chiffres", interview for *Atlantico* by Q. Manière, 2 October 2026.
-- "Toujours plus d’agents de l’Éducation nationale, chaque année moins d’élèves mais pas moins de classes sans profs… : alerte à la gestion désastreuse", interview for *Atlantico* by C. Garach, 4 September 2026.
+- ["Lycéens en colère : l’Éducation nationale ne manque pas de moyens, elle les perd en route, la vérité par les chiffres"](https://atlantico.fr/article/decryptage/greve-lyceens-budget-education-nationale-ou-passe-argent-Leonard-Moulin-Jean-Sebastien-Ferjou), interview for *Atlantico* by Q. Manière, 2 October 2026.
+- ["Toujours plus d’agents de l’Éducation nationale, chaque année moins d’élèves mais pas moins de classes sans profs… : alerte à la gestion désastreuse"](https://atlantico.fr/article/decryptage/toujours-plus-dagents-de-leducation-nationale-chaque-annee-moins-deleves-mais-pas-moins-de-classes-sans-profs-alerte-a-la-gestion-desastreuse), interview for *Atlantico* by C. Garach, 4 September 2026.
 - "Rentrée scolaire : les parents ont-ils raison de se ruer sur les écoles privées ?", interview for *Le Point* by C. Lefebvre, online, 30 August 2026.
 - "Nos écoles menacées : 73 000 classes en moins en dix ans, de la maternelle au lycée", interview for *Le Dauphiné Libéré* by B. Kolenc, 29 August 2026.
-- "La question n’est plus celle du niveau", *Le 1 hebdo*, n°606, 26 August 2026.
-- "End of égalité? France bids adieu to low fees for international students", interview for *Times Higher Education* by S. Asaf, online, 29 May 2026.
+- ["La question n’est plus celle du niveau"](https://le1hebdo.fr/journal/numeros/606/public-prive-la-lutte-des-classes/ducation.html), *Le 1 hebdo*, n°606, 26 August 2026.
+- ["End of égalité? France bids adieu to low fees for international students"](https://www.timeshighereducation.com/depth/end-egalite-frances-adieu-low-fees-international-students), interview for *Times Higher Education* by S. Asaf, online, 29 May 2026.
 - "Enseignement privé, la fin du consensus ?", interview for *La Vie* by M. Quenet, online, 16 April 2026.
 - "Le nombre d’élèves en forte baisse dans les années à venir : comment la chute de la natalité va se manifester académie par académie", interview for *BFM* by S. Cazaux and T. Magoria, online, 11 April 2026.
 - "Éducation : comment sont classés les meilleurs collèges et lycées ?", interview for *La Croix* by C. Houdaille, online, 3 April 2026.
 - "Pas de liberté sans choix", interview for *Famille & éducation* by M. Quenet, March–April 2026, p. 16-17.
 - "Parcoursup : comment la pandémie de Covid a rebattu les cartes de l’orientation", interview for *Les Echos* by M.-C. Corbier, online, 18 January 2026.
 - "Orientation, décrochage : comment la crise sanitaire a durablement affecté les parcours des étudiants", interview for *La Croix* by C. Houdaille, online, 9 January 2026.
-- "En France, les élèves progressent et réussissent mieux dans le privé que dans le public, voici pourquoi", *Slate*, online, 17 December 2025.
+- ["En France, les élèves progressent et réussissent mieux dans le privé que dans le public, voici pourquoi"](https://www.slate.fr/societe/france-ecole-privee-reussit-mieux-enseignement-public-resultats-progres-eleves-college-milieu-social-education-nationale), *Slate*, online, 17 December 2025.
 - "Scolarité : est-ce que le privé fait mieux que le public ?", *20 minutes*, online, 17 December 2025.
 - "Réussite scolaire : le privé fait-il vraiment mieux que le public ? Voici ce que révèlent les chiffres", *Ouest France*, L’édition du soir, p. 13, 15 December 2025.
 - "Scolarité : le privé fait-il mieux que le public ?", *Sud Ouest*, online, 15 December 2025.
@@ -83,32 +82,7 @@ lead: "Talks, interviews and media appearances."
 - ["Se prostituer pour payer ses frais de scolarité ?"](http://www.liberation.fr/societe/2013/01/09/se-prostituer-pour-payer-ses-frais-de-scolarite_872789), with Elsa Boulet, David Flacher and Hugo Harari-Kermadec, *Libération*, n°9848, p. 20, 9 January 2013.
 - ["Enseignement supérieur : une machine à reproduire les inégalités ?"](https://www.marianne.net/societe/10-enseignement-superieur-une-machine-reproduire-les-inegalites), with David Flacher and Hugo Harari-Kermadec, *Marianne*, n°773, p. 120, 11 February 2012.
 
-## Expertise
-
-- Hearing by the expert committee on the outlook for scientific employment, Ministry of Higher Education and Research (MESR), 2026.
-- Round table on a bill for a universal study autonomy allowance, French Senate, 2023.
-- Hearing for a mission on student life, MESR, 2022.
-- Hearing for a mission on indicators of student living conditions, MESR, 2022.
-- Round table on tuition fees in higher education, Cour des comptes, 2018.
-
-## Public engagement
-
-- Editorial Spotlight, *PLOS ONE*, 2026.
-- Seminar for expert-referents, RenaSup, 2026.
-- Conference of the Association of Directors General of Services, Inalco, 2026.
-- Meeting of economics and social sciences (SES) teachers of the Paris academy, Campus Condorcet, 2025.
-- Meeting of SES regional inspectors (IA-IPR), Ined, 2024.
-- Scientific speed dating, Ined, 2024.
-- Paroles de chercheuses et de chercheurs, Lycée Eugène Delacroix, 2022.
-- Ined travelling seminar, Lycée Dorian and Collège-lycée Henri-Wallon, 2016 and 2017.
-- Carte blanche at the congress of the Conférence des grandes écoles, Rennes, 2017.
-- Talk on educational inequalities, Thonon-les-Bains, 2017.
-- Paroles de chercheur·e·s, Ined, 2017.
-- Café des sciences sociales of APSES, Paris, 2016.
-- Science outreach workshops with the Paris-Montagne association, Collèges Lucie Faure and Georges Méliès, 2013 and 2014.
-- Paris-Montagne science festival, ENS Ulm, 2013.
-- General culture lectures, Lycée Sainte-Croix-des-Neiges, 2011–2015.
-
 ## Other
 
+- ["Editorial Spotlight: Léonard Moulin"](https://everyone.plos.org/?p=12617), *PLOS ONE* (EveryONE blog), online, 2026.
 - [In our researchers’ own words](https://www.ined.fr/en/everything_about_population/demographic-facts-sheets/researchers-words/leonard-moulin/), Ined, online, January 2017.
