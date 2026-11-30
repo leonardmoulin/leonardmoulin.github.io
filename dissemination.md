@@ -8,6 +8,7 @@ lead: "Talks, interviews and media appearances."
 
 ## Video
 
+- "Scolarité : le privé fait-il mieux que le public ?", interview for *The Conversation*, 4 March 2026.
 - ["Le choix de l’école privée : une stratégie éducative payante ?"](https://www.youtube.com/watch?v=ZMl2gP5G3eg&t=1182s), Colloque stratégies éducatives des familles, *Collège de France*, 17 December 2024.
 - ["Ecole et gratuité : la difficile équation ?"](https://www.6play.fr/le-1245-p_1056/12-45-du-jeudi-16-septembre-c_12892835), program Le 12 : 45, *M6*, 16 September 2021.
 - ["En route vers la destruction de l’université ?"](https://www.youtube.com/watch?v=hH6FreA-qCI), program L’éco à contre-courant, *Médiapart*, 14 April 2018.
@@ -16,6 +17,9 @@ lead: "Talks, interviews and media appearances."
 
 ## Radio
 
+- "Journal de 8h", *France Culture*, 5 October 2026.
+- "Démographie scolaire en baisse : faut-il s’inquiéter pour l’avenir de l’école ?", program Je pense donc j’agis, *RCF*, 16 April 2026.
+- "5 ans après le Covid : une génération d’élèves sacrifiée en Europe ?", program Les Chantiers de la recherche, Les Matins, *France Culture*, 17 December 2025.
 - ["Le journal de l’économie"](https://www.radioclassique.fr/podcasts-et-emissions/la-matinale-economique/journal-de-6h45/), program La matinale économique, *Radio Classique*, 9 March 2023.
 - ["Frais de scolarité en France - "On nous brise notre rêve""](https://www.medi1.com/episode/frais-de-scolarit%C3%A9-en-france----on-nous-brise-notre-r%C3%AAve--181297), program Eco sans frontières, *Medi 1 Radio*, 15 December 2018.
 - ["Frais de scolarité"](https://www.radiocampusparis.org/la-matinale-frais-de-scolarite-la-classe-americaine/), program La matinale de 19h, *Radio Campus Paris*, 12 December 2018.
@@ -30,6 +34,23 @@ lead: "Talks, interviews and media appearances."
 
 ## Press
 
+- "Lycéens en colère : l’Éducation nationale ne manque pas de moyens, elle les perd en route, la vérité par les chiffres", interview for *Atlantico* by Q. Manière, 2 October 2026.
+- "Toujours plus d’agents de l’Éducation nationale, chaque année moins d’élèves mais pas moins de classes sans profs… : alerte à la gestion désastreuse", interview for *Atlantico* by C. Garach, 4 September 2026.
+- "Rentrée scolaire : les parents ont-ils raison de se ruer sur les écoles privées ?", interview for *Le Point* by C. Lefebvre, online, 30 August 2026.
+- "Nos écoles menacées : 73 000 classes en moins en dix ans, de la maternelle au lycée", interview for *Le Dauphiné Libéré* by B. Kolenc, 29 August 2026.
+- "La question n’est plus celle du niveau", *Le 1 hebdo*, n°606, 26 August 2026.
+- "End of égalité? France bids adieu to low fees for international students", interview for *Times Higher Education* by S. Asaf, online, 29 May 2026.
+- "Enseignement privé, la fin du consensus ?", interview for *La Vie* by M. Quenet, online, 16 April 2026.
+- "Le nombre d’élèves en forte baisse dans les années à venir : comment la chute de la natalité va se manifester académie par académie", interview for *BFM* by S. Cazaux and T. Magoria, online, 11 April 2026.
+- "Éducation : comment sont classés les meilleurs collèges et lycées ?", interview for *La Croix* by C. Houdaille, online, 3 April 2026.
+- "Pas de liberté sans choix", interview for *Famille & éducation* by M. Quenet, March–April 2026, p. 16-17.
+- "Parcoursup : comment la pandémie de Covid a rebattu les cartes de l’orientation", interview for *Les Echos* by M.-C. Corbier, online, 18 January 2026.
+- "Orientation, décrochage : comment la crise sanitaire a durablement affecté les parcours des étudiants", interview for *La Croix* by C. Houdaille, online, 9 January 2026.
+- "En France, les élèves progressent et réussissent mieux dans le privé que dans le public, voici pourquoi", *Slate*, online, 17 December 2025.
+- "Scolarité : est-ce que le privé fait mieux que le public ?", *20 minutes*, online, 17 December 2025.
+- "Réussite scolaire : le privé fait-il vraiment mieux que le public ? Voici ce que révèlent les chiffres", *Ouest France*, L’édition du soir, p. 13, 15 December 2025.
+- "Scolarité : le privé fait-il mieux que le public ?", *Sud Ouest*, online, 15 December 2025.
+- "« C’est stressant de faire un si gros prêt » : jusqu’où ira la flambée des frais de scolarité des écoles de commerce ?", interview for *Challenges* by M. Perroud, online, 11 July 2025.
 - ["Cinq ans après, les cicatrices d’une "génération Covid" : "Je ne me projette plus qu’à court terme"](https://www.lemonde.fr/campus/article/2025/03/25/cinq-ans-apres-les-cicatrices-d-une-generation-covid-je-ne-me-projette-plus-qu-a-court-terme_6585663_4401467.html), interview for *Le Monde (Campus)* by Alice Raybaud, online, 25 March 2025.
 - ["En école de commerce, l’endettement des étudiants s’aggrave : ’’Je n’ai pas le droit à l’erreur et plus vraiment de flexibilité dans le choix de mon orientation""](https://www.lemonde.fr/campus/article/2023/11/22/en-ecole-de-commerce-l-endettement-des-etudiants-s-aggrave-je-n-ai-pas-le-droit-a-l-erreur-et-plus-vraiment-de-flexibilite-dans-le-choix-de-mon-orientation_6201622_4401467.html), interview for *Le Monde (Campus)* by Iris Deroeux, p. 2-3, 23 November 2023.
 - ["Allocation étudiante : le modèle danois pourrait-il être transposé en France ?"](https://etudiant.lefigaro.fr/article/vie-etudiante/allocation-etudiante-le-modele-danois-pourrait-il-etre-transpose-en-france-20231005/), interview for *Le Figaro* by Jeanne Paturaud, online, 5 October 2023.
@@ -61,6 +82,32 @@ lead: "Talks, interviews and media appearances."
 - ["Etudiants : vos frais d’inscription vont augmenter !"](https://blogs.mediapart.fr/edition/les-batailles-de-legalite/article/280114/etudiants-vos-frais-d-inscription-vont-augmenter), with David Flacher, Hugo Harari-Kermadec and Sabina Issehnane, *Médiapart*, online, 28 January 2014.
 - ["Se prostituer pour payer ses frais de scolarité ?"](http://www.liberation.fr/societe/2013/01/09/se-prostituer-pour-payer-ses-frais-de-scolarite_872789), with Elsa Boulet, David Flacher and Hugo Harari-Kermadec, *Libération*, n°9848, p. 20, 9 January 2013.
 - ["Enseignement supérieur : une machine à reproduire les inégalités ?"](https://www.marianne.net/societe/10-enseignement-superieur-une-machine-reproduire-les-inegalites), with David Flacher and Hugo Harari-Kermadec, *Marianne*, n°773, p. 120, 11 February 2012.
+
+## Expertise
+
+- Hearing by the expert committee on the outlook for scientific employment, Ministry of Higher Education and Research (MESR), 2026.
+- Round table on a bill for a universal study autonomy allowance, French Senate, 2023.
+- Hearing for a mission on student life, MESR, 2022.
+- Hearing for a mission on indicators of student living conditions, MESR, 2022.
+- Round table on tuition fees in higher education, Cour des comptes, 2018.
+
+## Public engagement
+
+- Editorial Spotlight, *PLOS ONE*, 2026.
+- Seminar for expert-referents, RenaSup, 2026.
+- Conference of the Association of Directors General of Services, Inalco, 2026.
+- Meeting of economics and social sciences (SES) teachers of the Paris academy, Campus Condorcet, 2025.
+- Meeting of SES regional inspectors (IA-IPR), Ined, 2024.
+- Scientific speed dating, Ined, 2024.
+- Paroles de chercheuses et de chercheurs, Lycée Eugène Delacroix, 2022.
+- Ined travelling seminar, Lycée Dorian and Collège-lycée Henri-Wallon, 2016 and 2017.
+- Carte blanche at the congress of the Conférence des grandes écoles, Rennes, 2017.
+- Talk on educational inequalities, Thonon-les-Bains, 2017.
+- Paroles de chercheur·e·s, Ined, 2017.
+- Café des sciences sociales of APSES, Paris, 2016.
+- Science outreach workshops with the Paris-Montagne association, Collèges Lucie Faure and Georges Méliès, 2013 and 2014.
+- Paris-Montagne science festival, ENS Ulm, 2013.
+- General culture lectures, Lycée Sainte-Croix-des-Neiges, 2011–2015.
 
 ## Other
 
