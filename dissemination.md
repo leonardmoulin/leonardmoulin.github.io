@@ -8,7 +8,7 @@ lead: "Talks, interviews and media appearances."
 
 ## Video
 
-- "Scolarité : le privé fait-il mieux que le public ?", interview for *The Conversation*, 4 March 2026.
+- ["Scolarité : le privé fait-il mieux que le public ?"](https://www.youtube.com/watch?v=6fmdH8mAI8g), interview for *The Conversation*, 4 March 2026.
 - ["Le choix de l’école privée : une stratégie éducative payante ?"](https://www.youtube.com/watch?v=ZMl2gP5G3eg&t=1182s), Colloque stratégies éducatives des familles, *Collège de France*, 17 December 2024.
 - ["Ecole et gratuité : la difficile équation ?"](https://www.6play.fr/le-1245-p_1056/12-45-du-jeudi-16-septembre-c_12892835), program Le 12 : 45, *M6*, 16 September 2021.
 - ["En route vers la destruction de l’université ?"](https://www.youtube.com/watch?v=hH6FreA-qCI), program L’éco à contre-courant, *Médiapart*, 14 April 2018.
@@ -17,9 +17,9 @@ lead: "Talks, interviews and media appearances."
 
 ## Radio
 
-- "Journal de 8h", *France Culture*, 5 October 2026.
+- ["Journal de 8h"](https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-lundi-05-octobre-2026-7058360), *France Culture*, 5 October 2026.
 - ["Démographie scolaire en baisse : faut-il s’inquiéter pour l’avenir de l’école ?"](https://www.rcf.fr/articles/actualite/demographie-scolaire-en-baisse-fautil-sinquieter-pour-lavenir-de-lecole), program Je pense donc j’agis, *RCF*, 16 April 2026.
-- "5 ans après le Covid : une génération d’élèves sacrifiée en Europe ?", program Les Chantiers de la recherche, Les Matins, *France Culture*, 17 December 2025.
+- ["5 ans après le Covid : une génération d’élèves sacrifiée en Europe ?"](https://www.radiofrance.fr/franceculture/podcasts/les-chantiers-de-la-recherche/les-chantiers-de-la-recherche-chronique-du-mercredi-17-decembre-2025-1258730), program Les Chantiers de la recherche, Les Matins, *France Culture*, 17 December 2025.
 - ["Le journal de l’économie"](https://www.radioclassique.fr/podcasts-et-emissions/la-matinale-economique/journal-de-6h45/), program La matinale économique, *Radio Classique*, 9 March 2023.
 - ["Frais de scolarité en France - "On nous brise notre rêve""](https://www.medi1.com/episode/frais-de-scolarit%C3%A9-en-france----on-nous-brise-notre-r%C3%AAve--181297), program Eco sans frontières, *Medi 1 Radio*, 15 December 2018.
 - ["Frais de scolarité"](https://www.radiocampusparis.org/la-matinale-frais-de-scolarite-la-classe-americaine/), program La matinale de 19h, *Radio Campus Paris*, 12 December 2018.
@@ -35,21 +35,21 @@ lead: "Talks, interviews and media appearances."
 
 - ["Lycéens en colère : l’Éducation nationale ne manque pas de moyens, elle les perd en route, la vérité par les chiffres"](https://atlantico.fr/article/decryptage/greve-lyceens-budget-education-nationale-ou-passe-argent-Leonard-Moulin-Jean-Sebastien-Ferjou), interview for *Atlantico* by Q. Manière, 2 October 2026.
 - ["Toujours plus d’agents de l’Éducation nationale, chaque année moins d’élèves mais pas moins de classes sans profs… : alerte à la gestion désastreuse"](https://atlantico.fr/article/decryptage/toujours-plus-dagents-de-leducation-nationale-chaque-annee-moins-deleves-mais-pas-moins-de-classes-sans-profs-alerte-a-la-gestion-desastreuse), interview for *Atlantico* by C. Garach, 4 September 2026.
-- "Rentrée scolaire : les parents ont-ils raison de se ruer sur les écoles privées ?", interview for *Le Point* by C. Lefebvre, online, 30 August 2026.
-- "Nos écoles menacées : 73 000 classes en moins en dix ans, de la maternelle au lycée", interview for *Le Dauphiné Libéré* by B. Kolenc, 29 August 2026.
+- ["Rentrée scolaire : les parents ont-ils raison de se ruer sur les écoles privées ?"](https://www.lepoint.fr/education/rentree-scolaire-les-parents-ont-ils-raison-de-se-ruer-sur-les-ecoles-privees-AQGT3BF6WVFLXEGMKDXLOEKO3Y/), interview for *Le Point* by C. Lefebvre, online, 30 August 2026.
+- ["Nos écoles menacées : 73 000 classes en moins en dix ans, de la maternelle au lycée"](https://www.ledauphine.com/education/2026/08/28/73-000-classes-en-moins-en-dix-ans-de-la-maternelle-au-lycee), interview for *Le Dauphiné Libéré* by B. Kolenc, 29 August 2026.
 - ["La question n’est plus celle du niveau"](https://le1hebdo.fr/journal/numeros/606/public-prive-la-lutte-des-classes/ducation.html), *Le 1 hebdo*, n°606, 26 August 2026.
 - ["End of égalité? France bids adieu to low fees for international students"](https://www.timeshighereducation.com/depth/end-egalite-frances-adieu-low-fees-international-students), interview for *Times Higher Education* by S. Asaf, online, 29 May 2026.
-- "Enseignement privé, la fin du consensus ?", interview for *La Vie* by M. Quenet, online, 16 April 2026.
-- "Le nombre d’élèves en forte baisse dans les années à venir : comment la chute de la natalité va se manifester académie par académie", interview for *BFM* by S. Cazaux and T. Magoria, online, 11 April 2026.
-- "Éducation : comment sont classés les meilleurs collèges et lycées ?", interview for *La Croix* by C. Houdaille, online, 3 April 2026.
+- ["Enseignement privé, la fin du consensus ?"](https://www.lavie.fr/actualite/societe/enseignement-prive-la-fin-du-consensus-103886.php), interview for *La Vie* by M. Quenet, online, 16 April 2026.
+- ["Le nombre d’élèves en forte baisse dans les années à venir : comment la chute de la natalité va se manifester académie par académie"](https://www.bfmtv.com/societe/education/cartes-le-nombre-d-eleves-en-forte-baisse-dans-les-annees-a-venir-comment-la-chute-de-la-natalite-va-se-manifester-academie-par-academie_AN-202604110048.html), interview for *BFM* by S. Cazaux and T. Magoria, online, 11 April 2026.
+- ["Éducation : comment sont classés les meilleurs collèges et lycées ?"](https://www.la-croix.com/societe/education-comment-sont-classes-les-meilleurs-colleges-et-lycees-20260402), interview for *La Croix* by C. Houdaille, online, 3 April 2026.
 - "Pas de liberté sans choix", interview for *Famille & éducation* by M. Quenet, March–April 2026, p. 16-17.
-- "Parcoursup : comment la pandémie de Covid a rebattu les cartes de l’orientation", interview for *Les Echos* by M.-C. Corbier, online, 18 January 2026.
-- "Orientation, décrochage : comment la crise sanitaire a durablement affecté les parcours des étudiants", interview for *La Croix* by C. Houdaille, online, 9 January 2026.
+- ["Parcoursup : comment la pandémie de Covid a rebattu les cartes de l’orientation"](https://www.lesechos.fr/politique-societe/education/parcoursup-comment-la-pandemie-de-covid-a-rebattu-les-cartes-de-lorientation-2210300), interview for *Les Echos* by M.-C. Corbier, online, 18 January 2026.
+- ["Orientation, décrochage : comment la crise sanitaire a durablement affecté les parcours des étudiants"](https://www.la-croix.com/societe/orientation-decrochage-comment-la-crise-sanitaire-a-durablement-affecte-les-parcours-des-etudiants-20260109), interview for *La Croix* by C. Houdaille, online, 9 January 2026.
 - ["En France, les élèves progressent et réussissent mieux dans le privé que dans le public, voici pourquoi"](https://www.slate.fr/societe/france-ecole-privee-reussit-mieux-enseignement-public-resultats-progres-eleves-college-milieu-social-education-nationale), *Slate*, online, 17 December 2025.
-- "Scolarité : est-ce que le privé fait mieux que le public ?", *20 minutes*, online, 17 December 2025.
-- "Réussite scolaire : le privé fait-il vraiment mieux que le public ? Voici ce que révèlent les chiffres", *Ouest France*, L’édition du soir, p. 13, 15 December 2025.
-- "Scolarité : le privé fait-il mieux que le public ?", *Sud Ouest*, online, 15 December 2025.
-- "« C’est stressant de faire un si gros prêt » : jusqu’où ira la flambée des frais de scolarité des écoles de commerce ?", interview for *Challenges* by M. Perroud, online, 11 July 2025.
+- ["Scolarité : est-ce que le privé fait mieux que le public ?"](https://www.20minutes.fr/societe/4191654-20251217-scolarite-prive-fait-mieux-public), *20 minutes*, online, 17 December 2025.
+- ["Réussite scolaire : le privé fait-il vraiment mieux que le public ? Voici ce que révèlent les chiffres"](https://www.ouest-france.fr/leditiondusoir/2025-12-15/reussite-scolaire-le-prive-fait-il-vraiment-mieux-que-le-public-voici-ce-que-revelent-les-chiffres-08519b9b-a28b-40fd-9c81-f7a2a0bd980a), *Ouest France*, L’édition du soir, p. 13, 15 December 2025.
+- ["Scolarité : le privé fait-il mieux que le public ?"](https://www.sudouest.fr/politique/education/scolarite-le-prive-fait-il-mieux-que-le-public-27082614.php), *Sud Ouest*, online, 15 December 2025.
+- ["« C’est stressant de faire un si gros prêt » : jusqu’où ira la flambée des frais de scolarité des écoles de commerce ?"](https://www.challenges.fr/grandes-ecoles/faire-hec-coute-plus-de-70-000-euros-jusquou-ira-la-flambee-des-frais-de-scolarite-des-ecoles-de-commerce_615842), interview for *Challenges* by M. Perroud, online, 11 July 2025.
 - ["Cinq ans après, les cicatrices d’une "génération Covid" : "Je ne me projette plus qu’à court terme"](https://www.lemonde.fr/campus/article/2025/03/25/cinq-ans-apres-les-cicatrices-d-une-generation-covid-je-ne-me-projette-plus-qu-a-court-terme_6585663_4401467.html), interview for *Le Monde (Campus)* by Alice Raybaud, online, 25 March 2025.
 - ["En école de commerce, l’endettement des étudiants s’aggrave : ’’Je n’ai pas le droit à l’erreur et plus vraiment de flexibilité dans le choix de mon orientation""](https://www.lemonde.fr/campus/article/2023/11/22/en-ecole-de-commerce-l-endettement-des-etudiants-s-aggrave-je-n-ai-pas-le-droit-a-l-erreur-et-plus-vraiment-de-flexibilite-dans-le-choix-de-mon-orientation_6201622_4401467.html), interview for *Le Monde (Campus)* by Iris Deroeux, p. 2-3, 23 November 2023.
 - ["Allocation étudiante : le modèle danois pourrait-il être transposé en France ?"](https://etudiant.lefigaro.fr/article/vie-etudiante/allocation-etudiante-le-modele-danois-pourrait-il-etre-transpose-en-france-20231005/), interview for *Le Figaro* by Jeanne Paturaud, online, 5 October 2023.
