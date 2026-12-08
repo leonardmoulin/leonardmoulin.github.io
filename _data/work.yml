@@ -2,9 +2,6 @@
 #   title     : titre ; url : lien (facultatif) ; coauthors : co-auteurs (facultatif)
 #   status    : état d'avancement (ex. « Revise and resubmit at *Journal* ») ; facultatif
 
-- title: "Comparative Review of Educational Inequalities: Longitudinal Perspectives from France and Italy"
-  coauthors: "Ilaria Lievore, Veronica Mobilio and Mattéo Lanoë"
-  status: "Provisional acceptance at *Comparative Education Review*"
 - title: "From School to the Labor Market: How Illness Shapes Pathways"
   coauthors: Mara Soncin and Giulia Vaiani
   status: "Revision requested by *Applied Economics*"
